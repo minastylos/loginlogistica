@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 10b - Sugestao de Copy Meio</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .copy-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .copy-main {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      border-left: 4px solid #f59e0b;
+    }
+    .copy-main h3 {
+      font-size: 24px;
+      color: #f59e0b;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .copy-main h3 svg {
+      width: 28px;
+      height: 28px;
+      stroke: #f59e0b;
+      stroke-width: 1.5;
+      fill: none;
+    }
+    .copy-main p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .copy-visual {
+      background: var(--bg-card);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .copy-visual h4 {
+      font-size: 16px;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+    .bar-compare {
+      display: flex;
+      gap: 16px;
+      align-items: flex-end;
+      height: 80px;
+    }
+    .bar {
+      width: 120px;
+      border-radius: 8px 8px 0 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: white;
+    }
+    .bar.high {
+      height: 100%;
+      background: #94a3b8;
+    }
+    .bar.low {
+      height: 50%;
+      background: var(--accent-green);
+    }
+    .x-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+    .x-item svg {
+      width: 20px;
+      height: 20px;
+      stroke: #ef4444;
+      stroke-width: 2;
+      fill: none;
+      flex-shrink: 0;
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+    .check-item svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--accent-green);
+      stroke-width: 2;
+      fill: none;
+      flex-shrink: 0;
+    }
+    .cta-box {
+      background: var(--bg-mint);
+      border-left: 4px solid var(--accent-green);
+      padding: 20px;
+      border-radius: 0 12px 12px 0;
+      margin-top: 20px;
+    }
+    .cta-box p {
+      margin: 0;
+      font-size: 17px;
+    }
+    .cta-box strong {
+      color: var(--accent-green);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content" style="padding: 50px 80px;">
+    <div class="slide-header" style="margin-bottom: 24px;">
+      <div class="section-label">MEIO DE FUNIL</div>
+      <h1 class="slide-title" style="font-size: 40px;">Sugestao de Copy - Card único</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="copy-layout">
+      <div class="copy-main">
+        <h3>
+          <svg viewBox="0 0 24 24"><path d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          Card Visual
+        </h3>
+        <p><strong>Seu orçamento logístico está vazando na estrada.</strong></p>
+
+        <div class="copy-visual">
+          <h4>Grafico: Rota Santos - Manaus</h4>
+          <div class="bar-compare">
+            <div class="bar high">rodoviário</div>
+            <div class="bar low">Log-In</div>
+          </div>
+          <p style="font-size: 14px; margin-top: 12px; margin-bottom: 0;"><strong>-30% Opex</strong> - Custo Real vs Custo Oculto</p>
+        </div>
+      </div>
+
+      <div class="copy-main">
+        <h3>
+          <svg viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          Legenda
+        </h3>
+
+        <p style="font-size: 17px; margin-bottom: 16px;">O transporte rodoviário cobra um "pedágio invisível" que não está na planilha:</p>
+
+        <div class="x-item">
+          <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          Custo do estoque parado em caminhoes quebrados
+        </div>
+        <div class="x-item">
+          <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          Premio de seguro inflacionado pelo risco de roubo
+        </div>
+        <div class="x-item">
+          <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          Hora-extra resolvendo B.O. de transporte
+        </div>
+
+        <div style="margin-top: 20px;">
+          <div class="check-item">
+            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+            <strong>previsibilidade:</strong> Saiba quanto vai gastar em 6 meses
+          </div>
+          <div class="check-item">
+            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+            <strong>Estoque Flutuante:</strong> Navios como armazem em trânsito
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <p>Clique e use nossa <strong>calculadora de Saving Intermodal</strong>. Descubra sua economia real em 3 cliques.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">TRIK</div>
+      <div class="page-number">10b</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 10 - Personas</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .persona-box {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      height: 100%;
+    }
+    .persona-box.químico { border-top: 5px solid #8b5cf6; }
+    .persona-box.alimentos { border-top: 5px solid #10b981; }
+    .persona-box.supply { border-top: 5px solid #3b82f6; }
+
+    .persona-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .persona-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+    }
+    .persona-box.químico .persona-icon { background: #f3e8ff; }
+    .persona-box.alimentos .persona-icon { background: #ecfdf5; }
+    .persona-box.supply .persona-icon { background: #eff6ff; }
+
+    .persona-box h3 {
+      font-size: 22px;
+      margin: 0;
+    }
+    .persona-box .sector {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+    .dor-section {
+      background: var(--bg-light);
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    .dor-section h5 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      margin: 0 0 10px 0;
+    }
+    .dor-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .dor-tag {
+      padding: 6px 12px;
+      background: white;
+      border-radius: 6px;
+      font-size: 14px;
+      color: var(--text-medium);
+    }
+    .story-quote {
+      font-style: italic;
+      font-size: 16px;
+      color: var(--primary-blue);
+      padding: 16px;
+      background: var(--bg-card);
+      border-left: 3px solid var(--accent-green);
+      margin-bottom: 16px;
+      border-radius: 0 8px 8px 0;
+    }
+    .cta-box {
+      padding: 16px;
+      background: var(--bg-mint);
+      border-radius: 10px;
+    }
+    .cta-box p {
+      font-size: 15px;
+      margin: 0;
+      color: var(--accent-green-dark);
+    }
+    .narrative-text {
+      font-size: 15px;
+      color: var(--text-light);
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label">MEIO DE FUNIL</div>
+      <h1 class="slide-title">Storytelling por Persona</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="three-cols" style="gap: 28px;">
+      <div class="persona-box químico">
+        <div class="persona-header">
+          <div class="persona-icon">&#9879;</div>
+          <div>
+            <h3>Gerente de Logística</h3>
+            <div class="sector">Químico / Petroquímico</div>
+          </div>
+        </div>
+
+        <div class="dor-section">
+          <h5>Dores centrais</h5>
+          <div class="dor-tags">
+            <span class="dor-tag">Risco (IMO, avaria)</span>
+            <span class="dor-tag">Compliance</span>
+            <span class="dor-tag">Custo alto + ESG</span>
+            <span class="dor-tag">Previsibilidade</span>
+          </div>
+        </div>
+
+        <div class="story-quote">
+          "Quando uma carga IMO atrasa ou avaria, o problema não é só o frete - é o risco operacional."
+        </div>
+
+        <p class="narrative-text">
+          <strong>Narrativa:</strong> Mostra medo real (multa, não conformidade) + cabotagem como menor avaria e melhor compliance.
+        </p>
+
+        <div class="cta-box">
+          <p><strong>CTA:</strong> "Diagnóstico de rota para cargas IMO"</p>
+        </div>
+      </div>
+
+      <div class="persona-box alimentos">
+        <div class="persona-header">
+          <div class="persona-icon">&#127869;</div>
+          <div>
+            <h3>Comprador</h3>
+            <div class="sector">Alimentos & Bebidas</div>
+          </div>
+        </div>
+
+        <div class="dor-section">
+          <h5>Dores centrais</h5>
+          <div class="dor-tags">
+            <span class="dor-tag">Custo logístico alto</span>
+            <span class="dor-tag">Sazonalidade</span>
+            <span class="dor-tag">Integridade (reefer)</span>
+          </div>
+        </div>
+
+        <div class="story-quote">
+          "Quando o frete come sua margem, o problema não é o preço - é o modal."
+        </div>
+
+        <p class="narrative-text">
+          <strong>Narrativa:</strong> Sazonalidade + pico de custo + cabotagem como previsibilidade e menor custo total.
+        </p>
+
+        <div class="cta-box">
+          <p><strong>CTA:</strong> "Compare custos: rodoviário x cabotagem"</p>
+        </div>
+      </div>
+
+      <div class="persona-box supply">
+        <div class="persona-header">
+          <div class="persona-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="1.5"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg></div>
+          <div>
+            <h3>Supply Chain</h3>
+            <div class="sector">Embalagens / Papel</div>
+          </div>
+        </div>
+
+        <div class="dor-section">
+          <h5>Dores centrais</h5>
+          <div class="dor-tags">
+            <span class="dor-tag">Volume alto</span>
+            <span class="dor-tag">Planejamento</span>
+            <span class="dor-tag">Gargalo operacional</span>
+          </div>
+        </div>
+
+        <div class="story-quote">
+          "Quando o volume cresce, improviso vira gargalo."
+        </div>
+
+        <p class="narrative-text">
+          <strong>Narrativa:</strong> Rodoviário como solução emergencial + cabotagem como alta capacidade e integração.
+        </p>
+
+        <div class="cta-box">
+          <p><strong>CTA:</strong> "Como escalar logística sem escalar custo"</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">TRIK</div>
+      <div class="page-number">10</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 01 - Capa</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cover-visual {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+    }
+    .funnel-icon {
+      width: 200px;
+      height: 200px;
+      position: relative;
+    }
+    .funnel-icon svg {
+      width: 100%;
+      height: 100%;
+    }
+    .floating-icons {
+      display: flex;
+      gap: 60px;
+    }
+    .floating-icon {
+      width: 80px;
+      height: 80px;
+      background: white;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    }
+    .floating-icon svg {
+      width: 40px;
+      height: 40px;
+      stroke: var(--primary-blue);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide cover">
+    <div class="left-panel">
+      <div class="logo">TRIK</div>
+
+      <div class="main-title">
+        <h1>Pilares do Storytelling</h1>
+        <div class="green-line"></div>
+        <div class="subtitle">Arquitetura Técnica dos Funis</div>
+        <div class="description">Estratégia de comunicação e estrutura de campanhas para Log-In Logística</div>
+        <div class="year">2026</div>
+      </div>
+
+      <div></div>
+    </div>
+
+    <div class="right-panel">
+      <div class="cover-visual">
+        <div class="funnel-icon">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Funnel shape -->
+            <path d="M30 40 L170 40 L120 100 L120 160 L80 160 L80 100 Z"
+                  fill="none" stroke="#1e3a5f" stroke-width="3"/>
+            <!-- Top section -->
+            <path d="M30 40 L170 40 L150 60 L50 60 Z" fill="#3b82f6" opacity="0.2"/>
+            <!-- Middle section -->
+            <path d="M50 60 L150 60 L130 85 L70 85 Z" fill="#f59e0b" opacity="0.2"/>
+            <!-- Bottom section -->
+            <path d="M70 85 L130 85 L120 100 L80 100 Z" fill="#ef4444" opacity="0.2"/>
+            <!-- Output -->
+            <path d="M80 100 L120 100 L120 160 L80 160 Z" fill="#10b981" opacity="0.3"/>
+            <!-- Labels -->
+            <text x="100" y="52" text-anchor="middle" fill="#3b82f6" font-size="12" font-weight="600">TOPO</text>
+            <text x="100" y="75" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="600">MEIO</text>
+            <text x="100" y="95" text-anchor="middle" fill="#ef4444" font-size="12" font-weight="600">FUNDO</text>
+          </svg>
+        </div>
+
+        <div class="floating-icons">
+          <div class="floating-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+              <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </div>
+          <div class="floating-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+              <path d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <div class="floating-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+              <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

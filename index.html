@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slides - Pilares do Storytelling Log-In</title>
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    :root {
+      --primary-blue: #1e3a5f;
+      --accent-green: #10b981;
+      --bg-light: #f8f9fc;
+      --text-dark: #1e293b;
+      --text-medium: #475569;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-light);
+      min-height: 100vh;
+      padding: 40px;
+    }
+
+    .header {
+      max-width: 1400px;
+      margin: 0 auto 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header h1 {
+      color: var(--primary-blue);
+      font-size: 32px;
+    }
+
+    .header .logo {
+      font-weight: 700;
+      font-size: 24px;
+      color: var(--primary-blue);
+      letter-spacing: 2px;
+    }
+
+    .export-btn {
+      background: var(--accent-green);
+      color: white;
+      border: none;
+      padding: 16px 32px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .export-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+    }
+
+    .export-btn:disabled {
+      background: #94a3b8;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .slides-grid {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 24px;
+    }
+
+    .slide-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .slide-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+    }
+
+    .slide-preview {
+      aspect-ratio: 16/9;
+      background: #e2e8f0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .slide-preview iframe {
+      width: 1920px;
+      height: 1080px;
+      border: none;
+      transform: scale(0.182);
+      transform-origin: top left;
+      pointer-events: none;
+    }
+
+    .slide-info {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .slide-number {
+      font-size: 14px;
+      color: var(--text-medium);
+    }
+
+    .slide-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .open-btn {
+      background: var(--primary-blue);
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .open-btn:hover {
+      background: #2a4a73;
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      background: var(--accent-green);
+      width: 0%;
+      transition: width 0.3s;
+      z-index: 1000;
+    }
+
+    .progress-text {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: var(--primary-blue);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 14px;
+      display: none;
+      z-index: 1000;
+    }
+
+    .instructions {
+      max-width: 1400px;
+      margin: 0 auto 40px;
+      padding: 24px;
+      background: white;
+      border-radius: 12px;
+      border-left: 4px solid var(--accent-green);
+    }
+
+    .instructions h3 {
+      color: var(--primary-blue);
+      margin-bottom: 12px;
+    }
+
+    .instructions p {
+      color: var(--text-medium);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .instructions code {
+      background: var(--bg-light);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="progress-text" id="progressText"></div>
+
+  <div class="header">
+    <div>
+      <div class="logo">TRIK</div>
+      <h1>Pilares do Storytelling - Log-In</h1>
+    </div>
+    <button class="export-btn" id="exportBtn" onclick="exportAllSlides()">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+        <polyline points="7 10 12 15 17 10"/>
+        <line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+      Exportar Todos (JPG)
+    </button>
+  </div>
+
+  <div class="instructions">
+    <h3>Como exportar os slides</h3>
+    <p>
+      <strong>Opção 1 - Automático:</strong> Clique no botão "Exportar Todos (JPG)" acima. Os slides serão baixados automaticamente como imagens JPG.<br><br>
+      <strong>Opção 2 - Manual via Puppeteer:</strong> Execute o script <code>node export-slides.js</code> na pasta do projeto para exportar todos os slides em alta qualidade.<br><br>
+      <strong>Opção 3 - Individual:</strong> Abra cada slide e use <code>Ctrl+P</code> para salvar como PDF ou use uma extensão de captura de tela.
+    </p>
+  </div>
+
+  <div class="slides-grid" id="slidesGrid">
+    <!-- Slides serao inseridos via JS -->
+  </div>
+
+  <script>
+    const slides = [
+      { file: 'slide-01-capa.html', title: 'Capa' },
+      { file: 'slide-02-principio-mae.html', title: 'Princípio-Mãe' },
+      { file: 'slide-03-traducao-pratica.html', title: 'Tradução Prática' },
+      { file: 'slide-04-pilares-intro.html', title: 'Pilares por Estágio' },
+      { file: 'slide-05-topo-titulo.html', title: 'Topo de Funil' },
+      { file: 'slide-06-topo-objetivo.html', title: 'Objetivo do Topo' },
+      { file: 'slide-07-topo-pilares.html', title: 'Pilares do Topo' },
+      { file: 'slide-08-meio-titulo.html', title: 'Meio de Funil' },
+      { file: 'slide-09-meio-estrutura.html', title: 'Estrutura do Meio' },
+      { file: 'slide-10-personas.html', title: 'Personas' },
+      { file: 'slide-11-fundo-titulo.html', title: 'Fundo de Funil' },
+      { file: 'slide-12-fundo-pilares.html', title: 'Pilares do Fundo' },
+      { file: 'slide-13-fundo-resultado.html', title: 'Resultado do Fundo' },
+      { file: 'slide-14-resumo-pilares.html', title: 'Resumo Visual' },
+      { file: 'slide-15-visao-geral-funis.html', title: 'Visão Geral dos Funis' },
+      { file: 'slide-16-funil1-demanda-pronta.html', title: 'Funil 1 - Demanda Pronta' },
+      { file: 'slide-17-google-ads-estrutura.html', title: 'Google Ads Estrutura' },
+      { file: 'slide-18-funil2-meta-intro.html', title: 'Funil 2 - Meta Ads' },
+      { file: 'slide-19-meta-estrutura.html', title: 'Meta Ads Estrutura' },
+      { file: 'slide-20-conversao-dados.html', title: 'Arquitetura Conversão' },
+      { file: 'slide-21-conexao-funis.html', title: 'Conexão dos Funis' },
+      { file: 'slide-22-resumo-mental.html', title: 'Resumo Mental' },
+      { file: 'slide-23-porque-arquitetura.html', title: 'Por que essa Arquitetura' },
+      { file: 'slide-24-encerramento.html', title: 'Encerramento' },
+      // Apresentação – Performance Search BOFU vs Search Legado (Fev 2026)
+      { file: 'slide-fev-01-capa.html', title: '[Fev] Capa' },
+      { file: 'slide-fev-02-comparativo.html', title: '[Fev] Comparativo Direto' },
+      { file: 'slide-fev-03-significado.html', title: '[Fev] O Que Significa' },
+      { file: 'slide-fev-04-eficiencia.html', title: '[Fev] Eficiência' },
+      { file: 'slide-fev-05-motivos.html', title: '[Fev] Motivos Performance' },
+      { file: 'slide-fev-06-escala.html', title: '[Fev] Projeção Escala' },
+      { file: 'slide-fev-07-estrategia.html', title: '[Fev] Estratégia' },
+      { file: 'slide-fev-08-salesforce.html', title: '[Fev] Salesforce' },
+      { file: 'slide-fev-09-conclusao.html', title: '[Fev] Conclusão' }
+    ];
+
+    // Render slides grid
+    const grid = document.getElementById('slidesGrid');
+    slides.forEach((slide, index) => {
+      const card = document.createElement('div');
+      card.className = 'slide-card';
+      card.innerHTML = `
+        <div class="slide-preview">
+          <iframe src="${slide.file}" loading="lazy"></iframe>
+        </div>
+        <div class="slide-info">
+          <div>
+            <div class="slide-number">Slide ${String(index + 1).padStart(2, '0')}</div>
+            <div class="slide-title">${slide.title}</div>
+          </div>
+          <a href="${slide.file}" target="_blank" class="open-btn">Abrir</a>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+
+    // Export function
+    async function exportAllSlides() {
+      const btn = document.getElementById('exportBtn');
+      const progressBar = document.getElementById('progressBar');
+      const progressText = document.getElementById('progressText');
+
+      btn.disabled = true;
+      btn.innerHTML = 'Exportando...';
+      progressText.style.display = 'block';
+
+      for (let i = 0; i < slides.length; i++) {
+        const slide = slides[i];
+        const progress = ((i + 1) / slides.length) * 100;
+
+        progressBar.style.width = progress + '%';
+        progressText.textContent = `Exportando slide ${i + 1} de ${slides.length}...`;
+
+        try {
+          // Create hidden iframe
+          const iframe = document.createElement('iframe');
+          iframe.style.position = 'fixed';
+          iframe.style.left = '-9999px';
+          iframe.style.width = '1920px';
+          iframe.style.height = '1080px';
+          iframe.src = slide.file;
+          document.body.appendChild(iframe);
+
+          // Wait for iframe to load
+          await new Promise(resolve => {
+            iframe.onload = resolve;
+            setTimeout(resolve, 2000);
+          });
+
+          // Wait a bit more for fonts and styles
+          await new Promise(resolve => setTimeout(resolve, 500));
+
+          // Capture with html2canvas
+          const canvas = await html2canvas(iframe.contentDocument.body, {
+            width: 1920,
+            height: 1080,
+            scale: 1,
+            useCORS: true,
+            allowTaint: true,
+            backgroundColor: '#f8f9fc'
+          });
+
+          // Download
+          const link = document.createElement('a');
+          link.download = `slide-${String(i + 1).padStart(2, '0')}.jpg`;
+          link.href = canvas.toDataURL('image/jpeg', 0.95);
+          link.click();
+
+          // Cleanup
+          document.body.removeChild(iframe);
+
+          // Small delay between exports
+          await new Promise(resolve => setTimeout(resolve, 300));
+        } catch (error) {
+          console.error(`Erro no slide ${i + 1}:`, error);
+        }
+      }
+
+      btn.disabled = false;
+      btn.innerHTML = `
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Exportar Todos (JPG)
+      `;
+      progressBar.style.width = '0%';
+      progressText.style.display = 'none';
+
+      alert('Exportacao concluida! Verifique sua pasta de downloads.');
+    }
+  </script>
+</body>
+</html>

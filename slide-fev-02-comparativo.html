@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 02 - Comparativo Direto</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 3vw;
+      font-size: clamp(16px, 1.8vw, 28px);
+    }
+    .comparison-table th, .comparison-table td {
+      padding: clamp(12px, 1.5vw, 24px);
+      text-align: left;
+      border-bottom: 1px solid var(--bg-card-alt);
+    }
+    .comparison-table th {
+      color: var(--text-muted);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .comparison-table td.highlight {
+      color: var(--primary-blue);
+      font-weight: 600;
+      background-color: rgba(59, 130, 246, 0.05);
+    }
+    .comparison-table td.legacy {
+      color: var(--text-medium);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label" contenteditable="true">RESULTADOS - FEVEREIRO 2026</div>
+      <h1 class="slide-title" contenteditable="true">1️⃣ Comparativo Direto 📊</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="card" style="padding: clamp(24px, 4vw, 60px);">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th contenteditable="true">Indicador</th>
+            <th style="color: var(--primary-blue);" contenteditable="true">Search BOFU (TRIK) 🎯</th>
+            <th contenteditable="true">Search Legado 📉</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td contenteditable="true"><strong>Investimento (R$)</strong></td>
+            <td class="highlight" contenteditable="true">4.963</td>
+            <td class="legacy" contenteditable="true">6.014</td>
+          </tr>
+          <tr>
+            <td contenteditable="true"><strong>CTR</strong></td>
+            <td class="highlight" contenteditable="true">18,26%</td>
+            <td class="legacy" contenteditable="true">8,19%</td>
+          </tr>
+          <tr>
+            <td contenteditable="true"><strong>CPC Médio</strong></td>
+            <td class="highlight" contenteditable="true">R$ 3,32</td>
+            <td class="legacy" contenteditable="true">R$ 8,37</td>
+          </tr>
+          <tr>
+            <td contenteditable="true"><strong>Conversões (leads)</strong></td>
+            <td class="highlight" contenteditable="true">48</td>
+            <td class="legacy" contenteditable="true">42</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small" contenteditable="true">TRIK</div>
+      <div class="page-number" contenteditable="true">02</div>
+    </div>
+  </div>
+  <script src="nav.js"></script>
+</body>
+</html>

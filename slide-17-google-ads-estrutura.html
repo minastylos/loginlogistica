@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 17 - Google Ads Estrutura</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .tree-box {
+      background: var(--bg-card);
+      border-radius: 12px;
+      padding: 32px;
+      font-family: 'Courier New', monospace;
+      font-size: 16px;
+      line-height: 2;
+    }
+    .tree-item {
+      color: var(--text-medium);
+    }
+    .tree-item.highlight {
+      color: var(--primary-blue);
+      font-weight: 600;
+    }
+    .tree-item.campaign {
+      color: var(--accent-green-dark);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label">ARQUITETURA GOOGLE ADS</div>
+      <h1 class="slide-title">Estrutura Macro de Campanhas</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="two-cols" style="gap: 60px;">
+      <div>
+        <div class="tree-box">
+          <div class="tree-item highlight">Conta Google Ads</div>
+          <div class="tree-item">|</div>
+          <div class="tree-item campaign">+-- Campanhas Institucionais (Marca)</div>
+          <div class="tree-item">|</div>
+          <div class="tree-item campaign">+-- Campanhas Cabotagem (Core)</div>
+          <div class="tree-item">|</div>
+          <div class="tree-item campaign">+-- Campanhas Problema Logístico (Topo/Meio)</div>
+          <div class="tree-item">|</div>
+          <div class="tree-item campaign">+-- Campanhas SLI (Produto específico)</div>
+          <div class="tree-item">|</div>
+          <div class="tree-item campaign">+-- Campanhas Remarketing (Search + Display + YT)</div>
+        </div>
+
+        <div class="alert-box mt-24">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+            <path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+          </svg>
+          <p style="margin: 0;"><strong>Papel do Google Ads:</strong> Captar demanda consciente, atender quem já sente a dor, trabalhar meio e fundo de funil.</p>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="mb-24">Detalhamento por Campanha</h3>
+
+        <div class="list-card mb-16">
+          <h4 style="margin: 0 0 8px 0;">1. Campanhas de Marca (Always On)</h4>
+          <p style="margin: 0; font-size: 14px;">Proteger marca + capturar demanda existente. Keywords: "login logística", "login cabotagem"</p>
+        </div>
+
+        <div class="list-card mb-16">
+          <h4 style="margin: 0 0 8px 0;">2. Campanhas Cabotagem - Core Business</h4>
+          <p style="margin: 0; font-size: 14px;">Fundo de funil (lead qualificado). Grupos: Transporte Marítimo, Cabotagem, Alternativa Rodoviário</p>
+        </div>
+
+        <div class="list-card mb-16">
+          <h4 style="margin: 0 0 8px 0;">3. Campanhas Problema Logístico</h4>
+          <p style="margin: 0; font-size: 14px;">Capturar quem NÃO conhece cabotagem. LP educacional: "Quando a cabotagem faz sentido"</p>
+        </div>
+
+        <div class="list-card mb-16">
+          <h4 style="margin: 0 0 8px 0;">4. Campanha SLI</h4>
+          <p style="margin: 0; font-size: 14px;">Produto específico. Meta: 1 cliente. Público altamente filtrado.</p>
+        </div>
+
+        <div class="list-card">
+          <h4 style="margin: 0 0 8px 0;">5. Remarketing</h4>
+          <p style="margin: 0; font-size: 14px;">Visitantes LP, leads não convertidos, engajados com vídeos. Formatos: Pesquisa, Display, YouTube.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">TRIK</div>
+      <div class="page-number">17</div>
+    </div>
+  </div>
+</body>
+</html>

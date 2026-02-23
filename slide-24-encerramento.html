@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 24 - Encerramento</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .closing-hero {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-light);
+      position: relative;
+      overflow: hidden;
+    }
+    .closing-hero::before {
+      content: '';
+      position: absolute;
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.08) 0%, transparent 70%);
+      top: -200px;
+      right: -200px;
+    }
+    .closing-hero::after {
+      content: '';
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(30, 58, 95, 0.05) 0%, transparent 70%);
+      bottom: -150px;
+      left: -150px;
+    }
+    .closing-content {
+      text-align: center;
+      max-width: 1000px;
+      padding: 60px;
+      position: relative;
+      z-index: 1;
+    }
+    .closing-content h1 {
+      color: var(--primary-blue);
+      font-size: 64px;
+      margin-bottom: 32px;
+      line-height: 1.2;
+    }
+    .closing-content .tagline {
+      font-size: 28px;
+      color: var(--text-medium);
+      margin-bottom: 60px;
+    }
+    .closing-logo {
+      font-size: 48px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      color: var(--primary-blue);
+      margin-bottom: 24px;
+    }
+    .closing-year {
+      font-size: 20px;
+      color: var(--accent-green);
+      font-weight: 600;
+    }
+    .green-line {
+      width: 100px;
+      height: 4px;
+      background: var(--accent-green);
+      margin: 40px auto;
+    }
+    .color-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 8px;
+      background: var(--primary-blue);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="closing-hero">
+      <div class="closing-content">
+        <div class="closing-logo">TRIK</div>
+        <div class="green-line"></div>
+        <h1>Pilares do Storytelling<br>Log-In logística</h1>
+        <div class="tagline">Arquitetura técnica de funis para geração de demanda B2B</div>
+        <div class="closing-year">2026</div>
+      </div>
+      <div class="color-bar"></div>
+    </div>
+  </div>
+</body>
+</html>

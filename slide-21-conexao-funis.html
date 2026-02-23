@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 21 - Conexão dos Funis</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .connection-diagram {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      margin: 40px 0;
+    }
+    .funnel-box {
+      width: 320px;
+      padding: 32px;
+      border-radius: 20px;
+      text-align: center;
+    }
+    .funnel-box.search {
+      background: linear-gradient(135deg, #4285f4 0%, #1967d2 100%);
+    }
+    .funnel-box.social {
+      background: linear-gradient(135deg, #1877f2 0%, #0d5ed8 100%);
+    }
+    .funnel-box h3 {
+      color: white;
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+    .funnel-box p {
+      color: rgba(255,255,255,0.9);
+      font-size: 15px;
+    }
+    .arrow-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .arrow-label {
+      background: var(--accent-green);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .double-arrow {
+      font-size: 40px;
+      color: var(--accent-green);
+    }
+    .flow-list {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .flow-item {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 24px;
+      background: var(--bg-card);
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+    .flow-bullet {
+      width: 12px;
+      height: 12px;
+      background: var(--accent-green);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label">INTEGRAÇÃO</div>
+      <h1 class="slide-title">Como os Funis se Conectam</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <p class="text-lg text-center mb-32">O pulo do gato: os funis não operam isolados - eles se alimentam mutuamente.</p>
+
+    <div class="connection-diagram">
+      <div class="funnel-box search">
+        <h3>Search (Google)</h3>
+        <p>Demanda Pronta<br>Fundo de Funil</p>
+      </div>
+
+      <div class="arrow-box">
+        <div class="arrow-label">REMARKETING</div>
+        <div class="double-arrow">&#8644;</div>
+        <div class="arrow-label">NUTRIÇÃO</div>
+      </div>
+
+      <div class="funnel-box social">
+        <h3>Meta / LinkedIn</h3>
+        <p>Demanda a Criar<br>Full Funnel</p>
+      </div>
+    </div>
+
+    <div class="flow-list">
+      <div class="flow-item">
+        <div class="flow-bullet"></div>
+        <p style="margin: 0;">Quem entra pelo <strong>Topo (Meta)</strong> &#8594; remarketing &#8594; Meio &#8594; Fundo</p>
+      </div>
+      <div class="flow-item">
+        <div class="flow-bullet"></div>
+        <p style="margin: 0;">Quem entra pelo <strong>Search (Fundo)</strong> &#8594; remarketing educativo (Topo/Meio)</p>
+      </div>
+      <div class="flow-item">
+        <div class="flow-bullet"></div>
+        <p style="margin: 0;">Quem <strong>não converte</strong> &#8594; nutrição + remarketing contínuo</p>
+      </div>
+    </div>
+
+    <div class="highlight-box green mt-32" style="max-width: 700px; margin-left: auto; margin-right: auto;">
+      <h3 style="font-size: 20px;">Tudo conectado por públicos personalizados</h3>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">TRIK</div>
+      <div class="page-number">21</div>
+    </div>
+  </div>
+</body>
+</html>

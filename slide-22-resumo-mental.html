@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 22 - Resumo Mental</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .mental-model {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .model-card {
+      background: white;
+      border-radius: 20px;
+      padding: 48px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    }
+    .model-card.search {
+      border-top: 6px solid #4285f4;
+    }
+    .model-card.social {
+      border-top: 6px solid #1877f2;
+    }
+    .model-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+    .model-icon svg {
+      width: 40px;
+      height: 40px;
+      stroke-width: 1.5;
+      fill: none;
+    }
+    .model-card.search .model-icon {
+      background: #e8f0fe;
+    }
+    .model-card.search .model-icon svg {
+      stroke: #4285f4;
+    }
+    .model-card.social .model-icon {
+      background: #e7f3ff;
+    }
+    .model-card.social .model-icon svg {
+      stroke: #1877f2;
+    }
+    .model-card h2 {
+      font-size: 28px;
+      margin-bottom: 24px;
+    }
+    .flow-visual {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 20px;
+      background: var(--bg-light);
+      border-radius: 12px;
+    }
+    .flow-step {
+      padding: 12px 20px;
+      background: white;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--text-dark);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .flow-arrow {
+      color: var(--accent-green);
+      font-size: 24px;
+    }
+    .flow-arrow svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--accent-green);
+      stroke-width: 2;
+      fill: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label">RESUMO</div>
+      <h1 class="slide-title">Resumo Visual (Mental)</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="mental-model">
+      <div class="model-card search">
+        <div class="model-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </div>
+        <h2>Search (Google Ads)</h2>
+        <p class="text-lg mb-24">Para quem já tem a dor identificada e busca solução ativa.</p>
+        <div class="flow-visual">
+          <div class="flow-step">Dor conhecida</div>
+          <span class="flow-arrow">
+            <svg viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </span>
+          <div class="flow-step">Solução direta</div>
+          <span class="flow-arrow">
+            <svg viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </span>
+          <div class="flow-step">Venda</div>
+        </div>
+      </div>
+
+      <div class="model-card social">
+        <div class="model-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+        </div>
+        <h2>Meta / LinkedIn</h2>
+        <p class="text-lg mb-24">Para quem ainda não sabe que tem um problema ou alternativa.</p>
+        <div class="flow-visual">
+          <div class="flow-step">Dor latente</div>
+          <span class="flow-arrow">
+            <svg viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </span>
+          <div class="flow-step">Educação</div>
+          <span class="flow-arrow">
+            <svg viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </span>
+          <div class="flow-step">Identificação</div>
+          <span class="flow-arrow">
+            <svg viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </span>
+          <div class="flow-step">Venda</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="max-width: 1000px; margin: 60px auto 0 auto; text-align: center;">
+      <h3 class="mb-16">Princípio unificador</h3>
+      <p class="text-lg" style="margin: 0;">
+        <strong>Não estamos vendendo "frete marítimo".</strong><br>
+        Estamos educando o mercado para considerar cabotagem como <span class="emphasis">alternativa logística ao transporte rodoviário</span>.
+      </p>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">TRIK</div>
+      <div class="page-number">22</div>
+    </div>
+  </div>
+</body>
+</html>

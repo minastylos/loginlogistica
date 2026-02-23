@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 19 - Meta Ads Estrutura</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .stage-section {
+      background: white;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      margin-bottom: 20px;
+    }
+    .stage-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .stage-badge {
+      padding: 8px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      color: white;
+    }
+    .stage-badge.topo { background: #3b82f6; }
+    .stage-badge.meio { background: #f59e0b; }
+    .stage-badge.fundo { background: #ef4444; }
+
+    .stage-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+    }
+    .content-block h5 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .content-block p, .content-block li {
+      font-size: 14px;
+      color: var(--text-medium);
+    }
+    .content-block ul {
+      list-style: none;
+      padding: 0;
+    }
+    .content-block li {
+      padding: 4px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label">ARQUITETURA META ADS</div>
+      <h1 class="slide-title">Estrutura por Estágio de Funil</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="stage-section">
+      <div class="stage-header">
+        <span class="stage-badge topo">TOPO</span>
+        <h3 style="margin: 0;">educação (Always On)</h3>
+      </div>
+      <div class="stage-content">
+        <div class="content-block">
+          <h5>Objetivo</h5>
+          <p>Consideração, vídeo views, tráfego qualificado</p>
+        </div>
+        <div class="content-block">
+          <h5>Conteúdos</h5>
+          <ul>
+            <li>"O que é cabotagem?"</li>
+            <li>"Quando a cabotagem NÃO é indicada"</li>
+            <li>"Por que o rodoviário encarece?"</li>
+          </ul>
+        </div>
+        <div class="content-block">
+          <h5>KPI</h5>
+          <ul>
+            <li>CPM</li>
+            <li>% de vídeo assistido</li>
+            <li>Público para remarketing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage-section">
+      <div class="stage-header">
+        <span class="stage-badge meio">MEIO</span>
+        <h3 style="margin: 0;">Dor + Personagem</h3>
+      </div>
+      <div class="stage-content">
+        <div class="content-block">
+          <h5>Objetivo</h5>
+          <p>Pré-qualificação do lead</p>
+        </div>
+        <div class="content-block">
+          <h5>Públicos</h5>
+          <ul>
+            <li>Engajados topo (vídeo 50%+)</li>
+            <li>Visitantes site</li>
+            <li>Interações anteriores</li>
+          </ul>
+        </div>
+        <div class="content-block">
+          <h5>Narrativa</h5>
+          <ul>
+            <li>"Quando a carga é perigosa..."</li>
+            <li>"Quando o frete come margem..."</li>
+            <li>"Volume alto exige previsibilidade"</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage-section">
+      <div class="stage-header">
+        <span class="stage-badge fundo">FUNDO</span>
+        <h3 style="margin: 0;">Remarketing (conversão)</h3>
+      </div>
+      <div class="stage-content">
+        <div class="content-block">
+          <h5>Públicos</h5>
+          <ul>
+            <li>Visitantes LP Cabotagem</li>
+            <li>Leads antigos</li>
+            <li>Lista CRM</li>
+          </ul>
+        </div>
+        <div class="content-block">
+          <h5>Oferta</h5>
+          <ul>
+            <li>Diagnóstico logístico</li>
+            <li>Avaliação de rota</li>
+            <li>Contato comercial direto</li>
+          </ul>
+        </div>
+        <div class="content-block">
+          <h5>Formatos</h5>
+          <ul>
+            <li>Formulário</li>
+            <li>WhatsApp</li>
+            <li>LP de conversão</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">TRIK</div>
+      <div class="page-number">19</div>
+    </div>
+  </div>
+</body>
+</html>

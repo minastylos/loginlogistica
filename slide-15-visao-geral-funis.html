@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 15 - Visão Geral dos Funis</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .section-hero {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--primary-blue);
+    }
+    .section-content {
+      text-align: center;
+      color: white;
+      max-width: 1400px;
+      padding: 60px;
+    }
+    .section-content h1 {
+      color: white;
+      font-size: 56px;
+      margin-bottom: 24px;
+    }
+    .section-content .subtitle {
+      font-size: 24px;
+      opacity: 0.8;
+      margin-bottom: 60px;
+    }
+    .macro-funis {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .macro-funil {
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: left;
+    }
+    .macro-funil h2 {
+      color: white;
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+    .macro-funil .tag {
+      display: inline-block;
+      padding: 6px 16px;
+      background: var(--accent-green);
+      border-radius: 20px;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    .macro-funil ul {
+      list-style: none;
+      padding: 0;
+    }
+    .macro-funil li {
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .macro-funil li:last-child {
+      border-bottom: none;
+    }
+    .macro-funil .motor {
+      margin-top: 24px;
+      padding: 16px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 8px;
+    }
+    .macro-funil .motor-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      opacity: 0.7;
+      margin-bottom: 4px;
+    }
+    .macro-funil .motor-value {
+      font-size: 20px;
+      font-weight: 600;
+    }
+    .note-box {
+      margin-top: 40px;
+      padding: 20px 32px;
+      background: rgba(16, 185, 129, 0.2);
+      border-radius: 12px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="section-hero">
+      <div class="section-content">
+        <h1>VISÃO GERAL DOS FUNIS</h1>
+        <div class="subtitle">A Log-In NÃO pode operar com um único funil. Precisa de 2 macro-funis rodando em paralelo.</div>
+
+        <div class="macro-funis">
+          <div class="macro-funil">
+            <h2>Macro-Funil A</h2>
+            <div class="tag">CURTO PRAZO</div>
+            <h3 style="color: white; font-size: 22px; margin-bottom: 20px;">Demanda Pronta</h3>
+            <ul>
+              <li><span style="color: var(--accent-green);">&#10003;</span> Pessoas que já buscam solução</li>
+              <li><span style="color: var(--accent-green);">&#10003;</span> Menor volume, maior intenção</li>
+              <li><span style="color: var(--accent-green);">&#10003;</span> ciclo de conversão mais curto</li>
+            </ul>
+            <div class="motor">
+              <div class="motor-label">Motor Principal</div>
+              <div class="motor-value">Google Ads</div>
+            </div>
+          </div>
+
+          <div class="macro-funil">
+            <h2>Macro-Funil B</h2>
+            <div class="tag">MEDIO/LONGO PRAZO</div>
+            <h3 style="color: white; font-size: 22px; margin-bottom: 20px;">Demanda a ser Criada</h3>
+            <ul>
+              <li><span style="color: var(--accent-green);">&#10003;</span> Pessoas que usam rodoviário por padrão</li>
+              <li><span style="color: var(--accent-green);">&#10003;</span> Maior volume, menor consciência</li>
+              <li><span style="color: var(--accent-green);">&#10003;</span> Requer educação e nutrição</li>
+            </ul>
+            <div class="motor">
+              <div class="motor-label">Motor Principal</div>
+              <div class="motor-value">Meta + LinkedIn + conteúdo</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <strong>Esses dois funis se alimentam entre si via remarketing.</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

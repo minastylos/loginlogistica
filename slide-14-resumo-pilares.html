@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 14 - Resumo Visual</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .funnel-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .funnel-stage-box {
+      width: 100%;
+      padding: 40px 60px;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      position: relative;
+    }
+    .funnel-stage-box.topo {
+      background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+      border-radius: 20px 20px 0 0;
+      clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
+      padding-bottom: 50px;
+    }
+    .funnel-stage-box.meio {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      clip-path: polygon(5% 0, 95% 0, 90% 100%, 10% 100%);
+      padding-top: 30px;
+      padding-bottom: 50px;
+      margin-top: -20px;
+    }
+    .funnel-stage-box.fundo {
+      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+      border-radius: 0 0 20px 20px;
+      clip-path: polygon(10% 0, 90% 0, 80% 100%, 20% 100%);
+      padding-top: 30px;
+      margin-top: -20px;
+    }
+    .stage-label {
+      font-size: 24px;
+      font-weight: 700;
+      color: white;
+      min-width: 100px;
+    }
+    .stage-flow {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex: 1;
+      justify-content: center;
+    }
+    .flow-item {
+      background: rgba(255,255,255,0.2);
+      padding: 12px 20px;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      font-weight: 500;
+    }
+    .flow-arrow {
+      color: rgba(255,255,255,0.6);
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label">RESUMO</div>
+      <h1 class="slide-title">Resumo Visual - Os Pilares do Storytelling</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="funnel-visual">
+      <div class="funnel-stage-box topo">
+        <div class="stage-label">TOPO</div>
+        <div class="stage-flow">
+          <div class="flow-item">Educação</div>
+          <span class="flow-arrow">&#8594;</span>
+          <div class="flow-item">Nova categoria mental</div>
+          <span class="flow-arrow">&#8594;</span>
+          <div class="flow-item">Cabotagem como alternativa</div>
+        </div>
+      </div>
+
+      <div class="funnel-stage-box meio">
+        <div class="stage-label">MEIO</div>
+        <div class="stage-flow">
+          <div class="flow-item">Dor real</div>
+          <span class="flow-arrow">&#8594;</span>
+          <div class="flow-item">Persona</div>
+          <span class="flow-arrow">&#8594;</span>
+          <div class="flow-item">Cabotagem como hipótese lógica</div>
+        </div>
+      </div>
+
+      <div class="funnel-stage-box fundo">
+        <div class="stage-label">FUNDO</div>
+        <div class="stage-flow">
+          <div class="flow-item">Filtro</div>
+          <span class="flow-arrow">&#8594;</span>
+          <div class="flow-item">Prova</div>
+          <span class="flow-arrow">&#8594;</span>
+          <div class="flow-item">Conversão segura</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="three-cols" style="gap: 32px; margin-top: 60px;">
+      <div class="card" style="text-align: center; border-left-color: #3b82f6;">
+        <h4 style="color: #3b82f6;">Topo</h4>
+        <p style="font-size: 15px;">Educa e reposiciona</p>
+      </div>
+      <div class="card" style="text-align: center; border-left-color: #f59e0b;">
+        <h4 style="color: #f59e0b;">Meio</h4>
+        <p style="font-size: 15px;">Conecta e qualifica</p>
+      </div>
+      <div class="card" style="text-align: center; border-left-color: #ef4444;">
+        <h4 style="color: #ef4444;">Fundo</h4>
+        <p style="font-size: 15px;">Converte com segurança</p>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">TRIK</div>
+      <div class="page-number">14</div>
+    </div>
+  </div>
+</body>
+</html>

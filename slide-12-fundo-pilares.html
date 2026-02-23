@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 12 - Pilares do Fundo</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .pillar-row {
+      display: flex;
+      align-items: stretch;
+      gap: 24px;
+      margin-bottom: 20px;
+    }
+    .pillar-main {
+      flex: 2;
+      background: white;
+      border-radius: 12px;
+      padding: 24px 28px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      border-left: 5px solid var(--primary-blue);
+    }
+    .pillar-side {
+      flex: 1;
+      background: var(--bg-card);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .pillar-num {
+      width: 36px;
+      height: 36px;
+      background: var(--primary-blue);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+    .pillar-main h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+    .pillar-main p {
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+    .pillar-main .quote {
+      font-size: 16px;
+      padding: 16px;
+      margin: 0;
+    }
+    .mint-box p {
+      font-size: 16px;
+    }
+    .tags {
+      gap: 10px;
+    }
+    .tags .tag {
+      font-size: 16px;
+      padding: 8px 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content" style="padding: 50px 80px;">
+    <div class="slide-header" style="margin-bottom: 30px;">
+      <div class="section-label">FUNDO DE FUNIL</div>
+      <h1 class="slide-title" style="font-size: 44px;">Pilares do Fundo</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="pillar-row">
+      <div class="pillar-main">
+        <div class="pillar-num">1</div>
+        <h3>Cabotagem não é para todo mundo</h3>
+        <p>Isso <strong>aumenta conversão</strong>. Parece contraintuitivo, mas gera confiança imediata.</p>
+        <div class="quote">
+          "Se sua carga é pequena, urgente ou pontual, talvez não seja a melhor opção.<br>
+          Se você trabalha com volume recorrente, aí sim vale analisar."
+        </div>
+      </div>
+      <div class="pillar-side">
+        <div class="mint-box">
+          <p style="margin: 0;"><strong>Efeito:</strong> Honestidade posiciona a Log-In como consultora, não como vendedora.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pillar-row">
+      <div class="pillar-main">
+        <div class="pillar-num">2</div>
+        <h3>Prova concreta</h3>
+        <p>Evidências tangíveis que sustentam a decisão racional:</p>
+        <div class="tags">
+          <span class="tag">Comparativos de custo</span>
+          <span class="tag">redução de CO2</span>
+          <span class="tag">TEUs embarcados</span>
+          <span class="tag">Cases por segmento</span>
+        </div>
+      </div>
+      <div class="pillar-side">
+        <div class="mint-box">
+          <p style="margin: 0;"><strong>Efeito:</strong> Remove objeções racionais e valida a escolha.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pillar-row" style="margin-bottom: 0;">
+      <div class="pillar-main">
+        <div class="pillar-num">3</div>
+        <h3>Próximo passo sem fricção</h3>
+        <p>CTAs claros com formulário filtrado:</p>
+        <div class="flex gap-16">
+          <div class="badge green">peça uma cotação</div>
+          <div class="badge green">diagnóstico de rota</div>
+          <div class="badge green">Fale com especialista</div>
+        </div>
+        <p style="font-size: 16px; color: var(--text-light); margin-top: 12px; margin-bottom: 0;">
+          <strong>Campos:</strong> tipo de carga, volume, origem/destino, segmento
+        </p>
+      </div>
+      <div class="pillar-side">
+        <div class="mint-box">
+          <p style="margin: 0;"><strong>Efeito:</strong> Qualifica o lead antes de chegar em Sales.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">TRIK</div>
+      <div class="page-number">12</div>
+    </div>
+  </div>
+</body>
+</html>

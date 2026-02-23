@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <title>Slide 04 - Pilares por Estágio</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .stage-card {
+      padding: 48px;
+      border-radius: 16px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .stage-card.topo {
+      background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    }
+    .stage-card.meio {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    }
+    .stage-card.fundo {
+      background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    }
+    .stage-card .emoji {
+      font-size: 56px;
+      margin-bottom: 24px;
+    }
+    .stage-card h2 {
+      color: white;
+      font-size: 32px;
+      margin-bottom: 16px;
+    }
+    .stage-card p {
+      color: rgba(255,255,255,0.9);
+      font-size: 18px;
+    }
+    .stage-card .subtitle {
+      color: rgba(255,255,255,0.7);
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+    .arrow-down {
+      display: flex;
+      justify-content: center;
+      padding: 16px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label">ESTRUTURA DO STORYTELLING</div>
+      <h1 class="slide-title">Pilares por Estágio de Funil</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <p class="text-lg mb-40">Estrutura completa: <strong>Topo - Meio - Fundo</strong>, com uma camada psicologica por tras de cada etapa.</p>
+
+    <div class="three-cols">
+      <div class="stage-card topo">
+        <div class="subtitle">Estágio 1</div>
+        <div class="emoji">&#128309;</div>
+        <h2>Topo de Funil</h2>
+        <p><strong>Educação + Reposicionamento Mental</strong></p>
+        <p style="margin-top: 16px; font-size: 16px;">Criar nova categoria mental</p>
+      </div>
+
+      <div class="stage-card meio">
+        <div class="subtitle">Estágio 2</div>
+        <div class="emoji">&#128993;</div>
+        <h2>Meio de Funil</h2>
+        <p><strong>Dor Explícita + Identificação</strong></p>
+        <p style="margin-top: 16px; font-size: 16px;">Conexão por persona</p>
+      </div>
+
+      <div class="stage-card fundo">
+        <div class="subtitle">Estágio 3</div>
+        <div class="emoji">&#128308;</div>
+        <h2>Fundo de Funil</h2>
+        <p><strong>Decisão, Prova e Segurança</strong></p>
+        <p style="margin-top: 16px; font-size: 16px;">redução de risco</p>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small">TRIK</div>
+      <div class="page-number">04</div>
+    </div>
+  </div>
+</body>
+</html>
