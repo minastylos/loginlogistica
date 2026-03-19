@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 06 - Cidades</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .city-layout {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 24px;
+    }
+    .city-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: clamp(14px, 1vw, 18px);
+    }
+    .city-table th,
+    .city-table td {
+      padding: 12px 10px;
+      border-bottom: 1px solid #dce6f0;
+      text-align: left;
+    }
+    .city-table th {
+      color: var(--text-light);
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label" contenteditable="true">LOCAL DO USUÁRIO | 1 A 19 DE MARÇO DE 2026</div>
+      <h1 class="slide-title" contenteditable="true">Algumas cidades já mostram bolsões claros de escala e eficiência</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="city-layout">
+      <div class="card" style="padding: 20px;">
+        <h3 contenteditable="true">Cidades com maior volume</h3>
+        <table class="city-table" style="margin-top: 14px;">
+          <thead>
+            <tr>
+              <th contenteditable="true">Cidade</th>
+              <th contenteditable="true">Conv.</th>
+              <th contenteditable="true">CPA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td contenteditable="true">São Paulo</td><td contenteditable="true">12</td><td contenteditable="true">R$ 39,50</td></tr>
+            <tr><td contenteditable="true">Rio de Janeiro</td><td contenteditable="true">11</td><td contenteditable="true">R$ 41,08</td></tr>
+            <tr><td contenteditable="true">Recife</td><td contenteditable="true">6</td><td contenteditable="true">R$ 17,38</td></tr>
+            <tr><td contenteditable="true">Balneário Camboriú</td><td contenteditable="true">5</td><td contenteditable="true">R$ 15,53</td></tr>
+            <tr><td contenteditable="true">Caxias do Sul</td><td contenteditable="true">5</td><td contenteditable="true">R$ 12,16</td></tr>
+            <tr><td contenteditable="true">Brasília</td><td contenteditable="true">4</td><td contenteditable="true">R$ 47,59</td></tr>
+            <tr><td contenteditable="true">Cuiabá</td><td contenteditable="true">4</td><td contenteditable="true">R$ 15,88</td></tr>
+            <tr><td contenteditable="true">Goiânia</td><td contenteditable="true">4</td><td contenteditable="true">R$ 34,73</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card-grid cols-1">
+        <div class="list-card green-border">
+          <h4 contenteditable="true">Volume grande não precisa significar CPA ruim</h4>
+          <p contenteditable="true">São Paulo e Rio concentram o maior volume absoluto, mas Recife já aparece como um ponto forte de eficiência dentro desse mapa.</p>
+        </div>
+        <div class="list-card">
+          <h4 contenteditable="true">Cidades menores com sinal desproporcionalmente bom</h4>
+          <p contenteditable="true">Caxias do Sul, Balneário Camboriú, Cuiabá e Uberlândia entregam CPA muito baixo no estágio atual. São ótimos sinais para monitorar e escalar com critério.</p>
+        </div>
+        <div class="list-card yellow-border">
+          <h4 contenteditable="true">Leitura prática</h4>
+          <p contenteditable="true">Vale separar listas de observação por cidade. Esse nível de detalhe ajuda o cliente a visualizar onde existe “bolsão” de demanda pronta.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small" contenteditable="true">TRIK</div>
+      <div class="page-number" contenteditable="true">06</div>
+    </div>
+  </div>
+  <script src="nav-mar.js"></script>
+</body>
+</html>

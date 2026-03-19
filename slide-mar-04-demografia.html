@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 04 - Demografia</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .demo-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+    }
+    .mini-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: clamp(14px, 1vw, 18px);
+      margin-top: 14px;
+    }
+    .mini-table th,
+    .mini-table td {
+      padding: 11px 10px;
+      border-bottom: 1px solid #dce6f0;
+      text-align: left;
+    }
+    .mini-table th {
+      color: var(--text-light);
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label" contenteditable="true">DEMOGRAFIA | 1 A 16 DE MARÇO DE 2026</div>
+      <h1 class="slide-title" contenteditable="true">O sinal demográfico ajuda, mas ainda carrega uma fatia grande de “desconhecido”</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="demo-grid">
+      <div class="card">
+        <h3 contenteditable="true">Agregado por gênero</h3>
+        <table class="mini-table">
+          <thead>
+            <tr>
+              <th contenteditable="true">Gênero</th>
+              <th contenteditable="true">Conv.</th>
+              <th contenteditable="true">CPA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td contenteditable="true">Feminino</td><td contenteditable="true">25</td><td contenteditable="true">R$ 28,47</td></tr>
+            <tr><td contenteditable="true">Masculino</td><td contenteditable="true">37</td><td contenteditable="true">R$ 35,28</td></tr>
+            <tr><td contenteditable="true">Desconhecida</td><td contenteditable="true">101</td><td contenteditable="true">R$ 44,60</td></tr>
+          </tbody>
+        </table>
+
+        <div class="mint-box" style="margin-top: 18px;">
+          <p contenteditable="true">Feminino está mais eficiente no agregado, mas 62% das conversões vieram em sexo/idade não identificados. O dado existe para orientar, não para cravar verdade absoluta.</p>
+        </div>
+      </div>
+
+      <div class="card-grid cols-2">
+        <div class="list-card green-border">
+          <h4 contenteditable="true">Feminino 45-54</h4>
+          <p contenteditable="true">7 conversões, CPA de R$ 15,34 e taxa de conversão de 9,46%. Melhor combinação de eficiência entre os recortes identificados.</p>
+        </div>
+        <div class="list-card green-border">
+          <h4 contenteditable="true">Masculino 55-64</h4>
+          <p contenteditable="true">8 conversões, CPA de R$ 20,98 e taxa de conversão de 9,20%. Público muito interessante para aumentar cobertura.</p>
+        </div>
+        <div class="list-card">
+          <h4 contenteditable="true">Feminino 35-44</h4>
+          <p contenteditable="true">11 conversões com CPA de R$ 23,02. É um dos cortes com volume real e boa estabilidade.</p>
+        </div>
+        <div class="list-card">
+          <h4 contenteditable="true">Masculino 45-54</h4>
+          <p contenteditable="true">12 conversões com CPA de R$ 30,23. Segue como um dos segmentos mais relevantes para Search.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight-box mt-24" style="text-align:left; background:#1d4ed8;">
+      <p style="margin:0;" contenteditable="true">Recomendação: usar gênero/idade como camada de ajuste fino, não como eixo principal de budget. O eixo executivo mais confiável neste momento continua sendo estado + intenção de busca.</p>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small" contenteditable="true">TRIK</div>
+      <div class="page-number" contenteditable="true">04</div>
+    </div>
+  </div>
+  <script src="nav-mar.js"></script>
+</body>
+</html>

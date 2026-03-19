@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 09 - Qualificação</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .qual-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+    }
+    .qual-box {
+      background: white;
+      border: 1px solid #dce6f0;
+      border-radius: 18px;
+      padding: 24px;
+    }
+    .qual-box .big {
+      font-size: clamp(36px, 4vw, 64px);
+      font-weight: 800;
+      color: var(--primary-blue);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .stack {
+      display: grid;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label" contenteditable="true">QUALIFICAÇÃO RD | 1 A 8 DE MARÇO DE 2026</div>
+      <h1 class="slide-title" contenteditable="true">A base de leads pagos mostra volume, mas ainda com muito ruído de qualificação</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="qual-grid">
+      <div class="qual-box">
+        <div class="big" contenteditable="true">37</div>
+        <p contenteditable="true">leads no export de qualificação pago enviado</p>
+        <div class="divider"></div>
+        <div class="big" style="color:#b91c1c;" contenteditable="true">24</div>
+        <p contenteditable="true">marcados como “Não Qualificado”</p>
+        <div class="divider"></div>
+        <div class="big" style="color:#1d4ed8;" contenteditable="true">13</div>
+        <p contenteditable="true">ainda sem descarte no arquivo exportado</p>
+      </div>
+
+      <div class="stack">
+        <div class="list-card yellow-border">
+          <h4 contenteditable="true">O que esse dado realmente prova</h4>
+          <p contenteditable="true">O CRM exportado mostra que existe volume de captação, mas ainda não existe consistência suficiente de fit comercial no início do mês. Isso aponta para refinamento de palavras-chave, formulário e camada de negativas.</p>
+        </div>
+        <div class="list-card">
+          <h4 contenteditable="true">Ruído de ICP aparece no próprio cadastro</h4>
+          <p contenteditable="true">A amostra traz muitos perfis de baixa aderência para a operação, como motorista, entregador, pessoa física e empresas sem relação clara com demanda logística B2B.</p>
+        </div>
+        <div class="list-card green-border">
+          <h4 contenteditable="true">Limite atual da prova de valor</h4>
+          <p contenteditable="true">Não foi possível cruzar qualificação por estado, porque o export de qualificação não veio com UF/cidade estruturados e a base completa do RD devolve “Desconhecido” para os leads pagos nesse campo.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight-box mt-24" style="text-align:left; background:#7f1d1d;">
+      <p style="margin:0;" contenteditable="true">Para provar valor comercial com mais força no próximo report, o ideal é exportar do CRM: UF/cidade do lead, etapa de oportunidade, motivo de perda padronizado e valor potencial por lead.</p>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small" contenteditable="true">TRIK</div>
+      <div class="page-number" contenteditable="true">09</div>
+    </div>
+  </div>
+  <script src="nav-mar.js"></script>
+</body>
+</html>

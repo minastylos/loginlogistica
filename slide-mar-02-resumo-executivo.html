@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 02 - Resumo Executivo</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+    .summary-card {
+      background: white;
+      border: 1px solid #dce6f0;
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+    .summary-card .label {
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 13px;
+    }
+    .summary-card .value {
+      margin-top: 10px;
+      font-size: clamp(28px, 3vw, 48px);
+      font-weight: 800;
+      color: var(--primary-blue);
+    }
+    .summary-card .detail {
+      margin-top: 10px;
+      color: var(--text-medium);
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    .delta-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+    }
+    .delta-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: clamp(14px, 1vw, 18px);
+    }
+    .delta-table th,
+    .delta-table td {
+      padding: 12px 10px;
+      border-bottom: 1px solid #dce6f0;
+      text-align: left;
+    }
+    .delta-table th {
+      color: var(--text-light);
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+    .good { color: #047857; font-weight: 700; }
+    .warn { color: #1d4ed8; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="slide content">
+    <div class="slide-header">
+      <div class="section-label" contenteditable="true">RESUMO EXECUTIVO</div>
+      <h1 class="slide-title" contenteditable="true">Março já superou fevereiro em volume, com ganho real de eficiência</h1>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="summary-grid">
+      <div class="summary-card">
+        <div class="label" contenteditable="true">Conversões</div>
+        <div class="value" contenteditable="true">185</div>
+        <div class="detail" contenteditable="true">Até 19 de março, contra 121 em todo fevereiro.</div>
+      </div>
+      <div class="summary-card">
+        <div class="label" contenteditable="true">Investimento</div>
+        <div class="value" contenteditable="true">R$ 7.516,60</div>
+        <div class="detail" contenteditable="true">Apenas 3,2% acima de fevereiro completo.</div>
+      </div>
+      <div class="summary-card">
+        <div class="label" contenteditable="true">CPA</div>
+        <div class="value" contenteditable="true">R$ 40,63</div>
+        <div class="detail" contenteditable="true">Melhora de 32,5% versus os R$ 60,22 de fevereiro.</div>
+      </div>
+      <div class="summary-card">
+        <div class="label" contenteditable="true">Ritmo diário</div>
+        <div class="value" contenteditable="true">9,7 conv/dia</div>
+        <div class="detail" contenteditable="true">Fevereiro fechou em 4,3 conv/dia. O pace dobrou.</div>
+      </div>
+    </div>
+
+    <div class="delta-grid">
+      <div class="card" style="border-left-color:#0f766e;">
+        <h3 contenteditable="true">Leitura de negócio</h3>
+        <ul class="bullet-list" style="margin-top: 18px;">
+          <li contenteditable="true">A campanha encontrou tração real em mercados específicos, especialmente São Paulo, Santa Catarina, Rio de Janeiro e Paraná.</li>
+          <li contenteditable="true">O ganho não veio só de volume: computador e celular ficaram mais eficientes do que em fevereiro.</li>
+          <li contenteditable="true">A página principal de captação já entrega 134,25 conversões, com CPA melhor do que em fevereiro.</li>
+          <li contenteditable="true">A camada de CRM ainda não permite provar qualidade por estado, porque o export de leads pagos não traz UF/cidade preenchidos.</li>
+        </ul>
+      </div>
+
+      <div class="card" style="padding: 20px;">
+        <h3 contenteditable="true">Março (1-19) vs Fevereiro (1-28)</h3>
+        <table class="delta-table" style="margin-top: 14px;">
+          <thead>
+            <tr>
+              <th contenteditable="true">Indicador</th>
+              <th contenteditable="true">Fev</th>
+              <th contenteditable="true">Mar</th>
+              <th contenteditable="true">Delta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td contenteditable="true">Conversões</td><td contenteditable="true">121</td><td contenteditable="true">185</td><td class="good" contenteditable="true">+52,9%</td></tr>
+            <tr><td contenteditable="true">Cliques</td><td contenteditable="true">2.744</td><td contenteditable="true">3.613</td><td class="good" contenteditable="true">+31,7%</td></tr>
+            <tr><td contenteditable="true">CPA</td><td contenteditable="true">R$ 60,22</td><td contenteditable="true">R$ 40,63</td><td class="good" contenteditable="true">-32,5%</td></tr>
+            <tr><td contenteditable="true">Conv./dia</td><td contenteditable="true">4,3</td><td contenteditable="true">9,7</td><td class="good" contenteditable="true">+125%</td></tr>
+            <tr><td contenteditable="true">CTR</td><td contenteditable="true">21,34%</td><td contenteditable="true">20,71%</td><td class="warn" contenteditable="true">estável</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="logo-small" contenteditable="true">TRIK</div>
+      <div class="page-number" contenteditable="true">02</div>
+    </div>
+  </div>
+  <script src="nav-mar.js"></script>
+</body>
+</html>

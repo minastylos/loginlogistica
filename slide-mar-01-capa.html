@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 01 - Capa Março 2026</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .cover-visual {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      padding: 48px;
+    }
+    .hero-stat {
+      background: white;
+      border-radius: 24px;
+      padding: 28px 34px;
+      min-width: 280px;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+      text-align: center;
+    }
+    .hero-stat .value {
+      font-size: clamp(36px, 5vw, 74px);
+      font-weight: 800;
+      color: var(--primary-blue);
+      line-height: 1;
+    }
+    .hero-stat .label {
+      margin-top: 10px;
+      color: var(--text-medium);
+      font-size: clamp(16px, 1.5vw, 24px);
+    }
+    .mini-stats {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .mini-stat {
+      background: rgba(255,255,255,0.9);
+      border: 1px solid rgba(30, 58, 95, 0.08);
+      border-radius: 18px;
+      padding: 18px 22px;
+      min-width: 180px;
+    }
+    .mini-stat strong {
+      display: block;
+      font-size: clamp(24px, 2.5vw, 40px);
+      color: var(--accent-green-dark);
+    }
+    .mini-stat span {
+      display: block;
+      margin-top: 8px;
+      color: var(--text-medium);
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide cover">
+    <div class="left-panel">
+      <div class="logo" contenteditable="true">TRIK</div>
+
+      <div class="main-title">
+        <h1 contenteditable="true">Relatório parcial de mídia paga</h1>
+        <div class="green-line"></div>
+        <div class="subtitle" contenteditable="true">Log-In Cabotagem BOFU | Março de 2026</div>
+        <div class="description" contenteditable="true">Leitura executiva do mês até agora, com foco em geografia, perfil demográfico, intenção de busca, páginas de destino e qualificação inicial dos leads.</div>
+        <div class="year" contenteditable="true">Google Ads: 1 a 19 de março de 2026 | Estados e gênero/idade: 1 a 16 de março de 2026</div>
+      </div>
+
+      <div></div>
+    </div>
+
+    <div class="right-panel">
+      <div class="cover-visual">
+        <div class="hero-stat">
+          <div class="value" contenteditable="true">185</div>
+          <div class="label" contenteditable="true">conversões até 19 de março</div>
+        </div>
+
+        <div class="mini-stats">
+          <div class="mini-stat">
+            <strong contenteditable="true">R$ 40,63</strong>
+            <span contenteditable="true">CPA médio do período</span>
+          </div>
+          <div class="mini-stat">
+            <strong contenteditable="true">3.613</strong>
+            <span contenteditable="true">cliques gerados</span>
+          </div>
+          <div class="mini-stat">
+            <strong contenteditable="true">20,7%</strong>
+            <span contenteditable="true">CTR consolidado</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="nav-mar.js"></script>
+</body>
+</html>
