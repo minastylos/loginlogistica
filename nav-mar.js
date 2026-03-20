@@ -12,8 +12,7 @@
     'slide-mar-08-landing-pages.html',
     'slide-mar-09-qualificacao-leads.html',
     'slide-mar-10-proximos-passos.html',
-    'slide-mar-11-campanha-intermodal.html',
-    'slide-mar-11-campanha-manaus.html'
+    'slide-mar-11-campanha-intermodal.html'
   ];
 
   const current = location.pathname.split('/').pop();
