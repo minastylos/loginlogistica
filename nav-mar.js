@@ -1,6 +1,7 @@
 /* Slides Navigation + Contenteditable System */
 (function() {
   const SLIDES = [
+    'slide-mar-00-introducao.html',
     'slide-mar-01-capa.html',
     'slide-mar-02-resumo-executivo.html',
     'slide-mar-03-geografia-estados.html',
@@ -10,7 +11,9 @@
     'slide-mar-07-intencao-busca.html',
     'slide-mar-08-landing-pages.html',
     'slide-mar-09-qualificacao-leads.html',
-    'slide-mar-10-proximos-passos.html'
+    'slide-mar-10-proximos-passos.html',
+    'slide-mar-11-campanha-intermodal.html',
+    'slide-mar-11-campanha-manaus.html'
   ];
 
   const current = location.pathname.split('/').pop();
