@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capa</title>
+  <link rel="stylesheet" href="../assets/report.css">
+  <script src="../assets/report-data.js"></script>
+  <script src="../assets/report-nav.js" defer></script>
+  <style>
+    .cover-full {
+      background: linear-gradient(135deg, #0d2b4a 0%, #1a5ea3 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 100px;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover-full::after {
+      content: '';
+      position: absolute;
+      top: -10%;
+      right: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(24, 180, 126, 0.15) 0%, transparent 70%);
+    }
+  </style>
+</head>
+<body>
+  <main class="cover-full">
+    <div class="eyebrow" data-bind="subtitle">Log-In Logística</div>
+    <h1 style="font-size: 84px; line-height: 1; margin: 32px 0 24px;" data-bind="title">PLANO DE CONTROLE SEMANAL</h1>
+    <div class="period" style="font-size: 28px; color: #a1ebd0;" data-bind="period">27 de Março à 04 de Abril de 2026</div>
+    
+    <div style="margin-top: 80px; width: 60px; height: 6px; background: var(--accent);"></div>
+  </main>
+</body>
+</html>

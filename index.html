@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -88,13 +89,13 @@
       background: white;
       border-radius: 16px;
       overflow: hidden;
-      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
       transition: transform 0.2s, box-shadow 0.2s;
     }
 
     .slide-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
     }
 
     .slide-preview {
@@ -198,6 +199,7 @@
     }
   </style>
 </head>
+
 <body>
   <div class="progress-bar" id="progressBar"></div>
   <div class="progress-text" id="progressText"></div>
@@ -209,9 +211,9 @@
     </div>
     <button class="export-btn" id="exportBtn" onclick="exportAllSlides()">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-        <polyline points="7 10 12 15 17 10"/>
-        <line x1="12" y1="15" x2="12" y2="3"/>
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+        <polyline points="7 10 12 15 17 10" />
+        <line x1="12" y1="15" x2="12" y2="3" />
       </svg>
       Exportar Todos (JPG)
     </button>
@@ -220,9 +222,12 @@
   <div class="instructions">
     <h3>Como exportar os slides</h3>
     <p>
-      <strong>Opção 1 - Automático:</strong> Clique no botão "Exportar Todos (JPG)" acima. Os slides serão baixados automaticamente como imagens JPG.<br><br>
-      <strong>Opção 2 - Manual via Puppeteer:</strong> Execute o script <code>node export-slides.js</code> na pasta do projeto para exportar todos os slides em alta qualidade.<br><br>
-      <strong>Opção 3 - Individual:</strong> Abra cada slide e use <code>Ctrl+P</code> para salvar como PDF ou use uma extensão de captura de tela.
+      <strong>Opção 1 - Automático:</strong> Clique no botão "Exportar Todos (JPG)" acima. Os slides serão baixados
+      automaticamente como imagens JPG.<br><br>
+      <strong>Opção 2 - Manual via Puppeteer:</strong> Execute o script <code>node export-slides.js</code> na pasta do
+      projeto para exportar todos os slides em alta qualidade.<br><br>
+      <strong>Opção 3 - Individual:</strong> Abra cada slide e use <code>Ctrl+P</code> para salvar como PDF ou use uma
+      extensão de captura de tela.
     </p>
   </div>
 
@@ -232,7 +237,7 @@
 
   <script>
     const slides = [
-      { file: 'slide-mar-00-introducao.html', title: '[Mar] Introdução' },
+      { file: 'reports/plano-controle-semanal-abril-2026/index.html', title: '🔥 [Abril] Plano de Controle Semanal' },
       { file: 'slide-mar-01-capa.html', title: '[Mar] Capa' },
       { file: 'slide-mar-02-resumo-executivo.html', title: '[Mar] Resumo Executivo' },
       { file: 'slide-mar-03-geografia-estados.html', title: '[Mar] Geografia por Estado' },
@@ -378,4 +383,5 @@
     }
   </script>
 </body>
+
 </html>

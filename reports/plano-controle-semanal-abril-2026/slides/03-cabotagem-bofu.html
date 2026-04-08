@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 03 - Cabotagem BOFU</title>
+  <link rel="stylesheet" href="../assets/report.css">
+  <script src="../assets/report-data.js"></script>
+  <script src="../assets/report-nav.js" defer></script>
+  <style>
+    .comparison-row { display: grid; grid-template-columns: 1fr 1fr 1fr; padding: 18px 24px; border-bottom: 1px solid var(--line); align-items: center; }
+    .comparison-row:last-child { border-bottom: none; }
+    .metric-label { font-weight: 700; color: var(--muted); font-size: 14px; text-transform: uppercase; }
+    .val-prev, .val-curr { font-size: 20px; }
+    .highlight { font-weight: 800; color: var(--brand); font-size: 24px; }
+    .kpi-main { background: var(--surface); border-radius: 20px; border: 1px solid var(--line); overflow: hidden; }
+    .kpi-header { background: var(--surface-alt); padding: 14px 24px; font-weight: 800; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; display: flex; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <main class="slide">
+    <header class="header">
+      <div class="section">SLIDE 2</div>
+      <h1>Campanha Cabotagem BOFU- GOOGLE ADS</h1>
+      <div class="title-line"></div>
+    </header>
+
+    <div class="kpi-main">
+      <div class="kpi-header">
+        <span>MÉTRICAS</span>
+        <span style="width: 150px">16/03 a 26/03</span>
+        <span style="width: 150px">27/03 a 06/04</span>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Investimento</div>
+        <div class="val-prev highlight" data-bind="cabotagem.prev.invest">R$ 4.332,27</div>
+        <div class="val-curr" data-bind="cabotagem.current.invest">R$ 4.304,81</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Impressões</div>
+        <div class="val-prev highlight" data-bind="cabotagem.prev.impressions">11.296</div>
+        <div class="val-curr" data-bind="cabotagem.current.impressions">9.178</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Cliques</div>
+        <div class="val-prev highlight" data-bind="cabotagem.prev.clicks">1.631</div>
+        <div class="val-curr" data-bind="cabotagem.current.clicks">1.500</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">CTR</div>
+        <div class="val-prev" data-bind="cabotagem.prev.ctr">14,44%</div>
+        <div class="val-curr highlight" data-bind="cabotagem.current.ctr">16,34%</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">CPC Médio</div>
+        <div class="val-prev highlight" data-bind="cabotagem.prev.cpc">R$ 2,66</div>
+        <div class="val-curr" data-bind="cabotagem.current.cpc">R$ 2,87</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Conversões</div>
+        <div class="val-prev" data-bind="cabotagem.prev.conv">89,67</div>
+        <div class="val-curr highlight" data-bind="cabotagem.current.conv">92,00</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Custo/Conv.</div>
+        <div class="val-prev" data-bind="cabotagem.prev.costConv">R$ 48,32</div>
+        <div class="val-curr highlight" data-bind="cabotagem.current.costConv">R$ 46,79</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Taxa de Conv.</div>
+        <div class="val-prev" data-bind="cabotagem.prev.rate">5,50%</div>
+        <div class="val-curr highlight" data-bind="cabotagem.current.rate">6,13%</div>
+      </div>
+    </div>
+
+    <div class="panel accent" style="margin-top: 24px;">
+      <p style="font-size: 18px;" data-bind="cabotagem.reading"></p>
+    </div>
+  </main>
+</body>
+</html>

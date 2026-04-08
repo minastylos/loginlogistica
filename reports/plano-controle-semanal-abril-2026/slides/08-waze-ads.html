@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 08 - Waze Ads</title>
+  <link rel="stylesheet" href="../assets/report.css">
+  <script src="../assets/report-data.js"></script>
+  <script src="../assets/report-nav.js" defer></script>
+  <style>
+    .waze-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 40px; }
+    .waze-card { background: #ffffff; border-radius: 24px; padding: 40px 30px; border: 1px solid var(--line); position: relative; text-align: center; }
+    .waze-card .icon { font-size: 40px; margin-bottom: 24px; background: #f0f9ff; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-left: auto; margin-right: auto; color: #33b1ff; }
+    .waze-card h3 { font-size: 22px; color: var(--brand); margin-bottom: 12px; }
+    .waze-card p { font-size: 16px; color: var(--muted); line-height: 1.5; }
+    .waze-warning { background: #fff9f0; border: 2px dashed #f59e0b; border-radius: 20px; padding: 32px; display: flex; gap: 24px; align-items: flex-start; }
+  </style>
+</head>
+<body>
+  <main class="slide">
+    <header class="header">
+      <div class="section">SLIDE 6</div>
+      <h1>Próximos passos: Waze Ads</h1>
+      <p style="font-size: 20px; font-weight: 500; color: var(--text);" data-bind="waze.introduction"></p>
+    </header>
+
+    <div class="waze-grid">
+      <div class="waze-card">
+        <div class="icon">📍</div>
+        <h3>Pinos (Pins)</h3>
+        <p id="w0-d"></p>
+      </div>
+      <div class="waze-card">
+        <div class="icon">🔍</div>
+        <h3>Busca (Search)</h3>
+        <p id="w1-d"></p>
+      </div>
+      <div class="waze-card">
+        <div class="icon">🚘</div>
+        <h3>Takeover</h3>
+        <p id="w2-d"></p>
+      </div>
+    </div>
+
+    <div class="waze-warning">
+      <span style="font-size: 32px;">🚦</span>
+      <p style="font-size: 18px; color: #92400e; line-height: 1.6; font-weight: 500; margin: 0;" data-bind="waze.outro"></p>
+    </div>
+
+    <script>
+      window.onload = function() {
+        if (window.REPORT_DATA && window.REPORT_DATA.waze) {
+          window.REPORT_DATA.waze.formats.forEach((f, i) => {
+            document.getElementById(`w${i}-d`).textContent = f.desc;
+          });
+          // Global bind
+          document.querySelectorAll("[data-bind]").forEach(el => {
+            const key = el.getAttribute("data-bind");
+            const val = key.split('.').reduce((o, i) => o[i], window.REPORT_DATA);
+            if(val) el.textContent = val;
+          });
+        }
+      }
+    </script>
+  </main>
+</body>
+</html>

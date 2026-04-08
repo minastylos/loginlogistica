@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slide 04 - Intermodal Search</title>
+  <link rel="stylesheet" href="../assets/report.css">
+  <script src="../assets/report-data.js"></script>
+  <script src="../assets/report-nav.js" defer></script>
+  <style>
+    .comparison-row { display: grid; grid-template-columns: 1fr 1fr 1fr; padding: 18px 24px; border-bottom: 1px solid var(--line); align-items: center; }
+    .comparison-row:last-child { border-bottom: none; }
+    .metric-label { font-weight: 700; color: var(--muted); font-size: 14px; text-transform: uppercase; }
+    .val-prev, .val-curr { font-size: 20px; }
+    .highlight { font-weight: 800; color: var(--brand); font-size: 24px; }
+    .kpi-main { background: var(--surface); border-radius: 20px; border: 1px solid var(--line); overflow: hidden; }
+    .kpi-header { background: var(--surface-alt); padding: 14px 24px; font-weight: 800; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; display: flex; justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <main class="slide">
+    <header class="header">
+      <div class="section">SLIDE 3</div>
+      <h1>Intermodal- GOOGLE ADS</h1>
+      <div class="title-line"></div>
+    </header>
+
+    <div class="kpi-main">
+      <div class="kpi-header">
+        <span>MÉTRICAS</span>
+        <span style="width: 150px">16/03 a 26/03</span>
+        <span style="width: 150px">27/03 a 06/04</span>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Investimento</div>
+        <div class="val-prev" data-bind="intermodalSearch.prev.invest">R$ 472,95</div>
+        <div class="val-curr highlight" data-bind="intermodalSearch.current.invest">R$ 733,05</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Impressões</div>
+        <div class="val-prev" data-bind="intermodalSearch.prev.impressions">1.876</div>
+        <div class="val-curr highlight" data-bind="intermodalSearch.current.impressions">6.710</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Cliques</div>
+        <div class="val-prev" data-bind="intermodalSearch.prev.clicks">207</div>
+        <div class="val-curr highlight" data-bind="intermodalSearch.current.clicks">567</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">CTR</div>
+        <div class="val-prev highlight" data-bind="intermodalSearch.prev.ctr">11,03%</div>
+        <div class="val-curr" data-bind="intermodalSearch.current.ctr">8,45%</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">CPC Médio</div>
+        <div class="val-prev" data-bind="intermodalSearch.prev.cpc">R$ 2,28</div>
+        <div class="val-curr highlight" data-bind="intermodalSearch.current.cpc">R$ 1,29</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Conversões</div>
+        <div class="val-prev highlight" data-bind="intermodalSearch.prev.conv">8,00</div>
+        <div class="val-curr" data-bind="intermodalSearch.current.conv">6,00</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Custo/Conv</div>
+        <div class="val-prev highlight" data-bind="intermodalSearch.prev.costConv">59,12</div>
+        <div class="val-curr" data-bind="intermodalSearch.current.costConv">122,17</div>
+      </div>
+      <div class="comparison-row">
+        <div class="metric-label">Taxa de Conv.</div>
+        <div class="val-prev highlight" data-bind="intermodalSearch.prev.rate">3,86%</div>
+        <div class="val-curr" data-bind="intermodalSearch.current.rate">1,06%</div>
+      </div>
+    </div>
+
+    <div class="panel accent" style="margin-top: 24px;">
+      <p style="font-size: 18px;" data-bind="intermodalSearch.reading"></p>
+    </div>
+  </main>
+</body>
+</html>

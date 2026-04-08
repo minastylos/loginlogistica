@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plano de Controle Semanal - Log-In</title>
+  <link rel="stylesheet" href="assets/report.css">
+  <script src="assets/report-data.js"></script>
+  <script>
+    window.onload = function() {
+      const data = window.REPORT_DATA;
+      if (data) {
+        document.title = data.title + " - " + data.subtitle;
+        document.querySelectorAll("[data-bind]").forEach(el => {
+          const key = el.getAttribute("data-bind");
+          el.textContent = key.split('.').reduce((o, i) => o[i], data);
+        });
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="index-wrap">
+    <h1 data-bind="title">PLANO DE CONTROLE SEMANAL</h1>
+    <p>
+      Análise de performance semanal organizada para Log-In Logística. 
+      Utilize as setas do teclado para navegar entre os slides.
+    </p>
+
+    <div class="slide-list">
+      <a class="slide-link" href="./slides/01-capa.html">
+        <strong>01. Capa</strong>
+        Abertura e Identificação.
+      </a>
+      <a class="slide-link" href="./slides/02-introducao.html">
+        <strong>02. Introdução</strong>
+        Objetivos do diagnóstico.
+      </a>
+      <a class="slide-link" href="./slides/03-cabotagem-bofu.html">
+        <strong>03. Cabotagem BOFU</strong>
+        Comparativo de performance.
+      </a>
+      <a class="slide-link" href="./slides/04-intermodal-search.html">
+        <strong>04. Intermodal Search</strong>
+        Diagnóstico de eficiência (LP).
+      </a>
+      <a class="slide-link" href="./slides/05-meta-ads.html">
+        <strong>04. Meta Ads</strong>
+        Status e Plano de Retomada.
+      </a>
+      <a class="slide-link" href="./slides/07-search-vs-pmax.html">
+        <strong>05. Search vs PMax</strong>
+        Comparativo Técnico.
+      </a>
+      <a class="slide-link" href="./slides/08-waze-ads.html">
+        <strong>06. Waze Ads</strong>
+        Marketing de Proximidade.
+      </a>
+      <a class="slide-link" href="./slides/09-consideracoes-finais.html">
+        <strong>07. Próximos Passos</strong>
+        Roadmap de Abril.
+      </a>
+    </div>
+
+    <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line);">
+      <a href="../../index.html" style="text-decoration: none; color: var(--brand); font-weight: 700;">← Voltar para todos os relatórios</a>
+    </div>
+  </main>
+</body>
+</html>
